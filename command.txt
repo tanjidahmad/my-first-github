@@ -1,0 +1,8 @@
+echo "# my-first-github" >> README.md   ata lagbe na
+git init
+every time commit
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/tanjidahmad/my-first-github.git
+git push -u origin main
